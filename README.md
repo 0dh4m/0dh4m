@@ -49,9 +49,9 @@ Architecture  : Client–server apps, REST APIs, real-time synchronization, audi
 | **[hotel-management-system](https://github.com/0dh4m/hotel-management-system)** | PHP 8 OOP, PDO, MySQL | Hotel & riad management for SARL HIND ET PIERRE: rooms, guests, bookings and MAD invoices. |
 | **[radio-maroc-live](https://github.com/0dh4m/radio-maroc-live)** | Vanilla JS, Bootstrap RTL, Web Audio | RTL streaming SPA with 24 Moroccan radio stations, favorites and an animated equalizer. |
 | **[movies-streaming-platform](https://github.com/0dh4m/movies-streaming-platform)** | PHP 8, JSON, i18n | Multilingual cinema catalog with multi-server embed playback, search, favorites and analytics. |
-| **[0dh4m.github.io](https://github.com/0dh4m/0dh4m.github.io)** | HTML5, CSS3, Vanilla JS | Canonical portfolio with 10 live demos, EN/FR content, a hacker terminal and Moroccan Futurism design. |
+| **[0dh4m.github.io](https://github.com/0dh4m/0dh4m.github.io)** | HTML5, CSS3, Vanilla JS | Portfolio with 10 project previews, EN/FR content and a Moroccan Futurism design. |
 
-👉 **Explore all 10 live demos:** [0dh4m.github.io](https://0dh4m.github.io/)
+👉 **Explore all 10 project previews:** [0dh4m.github.io](https://0dh4m.github.io/)
 
 ---
 
