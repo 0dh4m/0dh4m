@@ -54,8 +54,8 @@ Architecture  : Client–server apps, REST APIs, real-time synchronization, audi
 ### 📊 GitHub Activity & Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=0dh4m&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" alt="0dh4m GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0dh4m&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="0dh4m Top Languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0dh4m&amp;theme=github_dark" width="48%" alt="0dh4m GitHub profile summary: contributions, public repos and join date"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=0dh4m&amp;theme=github_dark" width="48%" alt="0dh4m top languages by repository"/>
 </p>
 
 ---
