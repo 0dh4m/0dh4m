@@ -44,14 +44,10 @@ Architecture  : Client–server apps, REST APIs, real-time synchronization, audi
 | **[happy-gym-pro](https://github.com/0dh4m/happy-gym-pro)** | C# WPF, PHP 8, MySQL, Gemini | PFE nutrition & meal-planning ecosystem with macro calculator, AI meal generation and WhatsApp OTP. |
 | **[duallumi-pro](https://github.com/0dh4m/duallumi-pro)** | Python, Bleak BLE, Electron | Reverse-engineered ELK-BLEDOM / KeepSmile lighting controller with desktop tray and PyQt6 UI. |
 | **[dualaudio-sync](https://github.com/0dh4m/dualaudio-sync)** | Python, WASAPI, SoCo UPnP | Routes Windows audio to a Sonos speaker and a Bluetooth/AUX speaker with millisecond delay calibration. |
-| **[tapocam-viewer](https://github.com/0dh4m/tapocam-viewer)** | Python, go2rtc, WebRTC, ONVIF | Low-latency Tapo C510W viewer with PTZ joystick and ONVIF authentication. |
-| **[pharmacare-pro-ai](https://github.com/0dh4m/pharmacare-pro-ai)** | Vanilla JS, LocalStorage, Gemini Vision | Interactive pharmacy demo: prescription OCR, interaction checks and MAD analytics. |
 | **[hotel-management-system](https://github.com/0dh4m/hotel-management-system)** | PHP 8 OOP, PDO, MySQL | Hotel & riad management for SARL HIND ET PIERRE: rooms, guests, bookings and MAD invoices. |
-| **[radio-maroc-live](https://github.com/0dh4m/radio-maroc-live)** | Vanilla JS, Bootstrap RTL, Web Audio | RTL streaming SPA with 24 Moroccan radio stations, favorites and an animated equalizer. |
-| **[movies-streaming-platform](https://github.com/0dh4m/movies-streaming-platform)** | PHP 8, JSON, i18n | Multilingual cinema catalog with multi-server embed playback, search, favorites and analytics. |
-| **[0dh4m.github.io](https://github.com/0dh4m/0dh4m.github.io)** | HTML5, CSS3, Vanilla JS | Portfolio with 10 project previews, EN/FR content and a Moroccan Futurism design. |
+| **[0dh4m.github.io](https://github.com/0dh4m/0dh4m.github.io)** | HTML5, CSS3, Vanilla JS | Portfolio with 6 project previews, EN/FR content and a Moroccan Futurism design. |
 
-👉 **Explore all 10 project previews:** [0dh4m.github.io](https://0dh4m.github.io/)
+👉 **Explore all 6 project previews:** [0dh4m.github.io](https://0dh4m.github.io/)
 
 ---
 
