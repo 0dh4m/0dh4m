@@ -40,14 +40,15 @@ Architecture  : Client–server apps, REST APIs, real-time synchronization, audi
 | Repository | Stack | Highlights |
 |---|---|---|
 | **[watch-together](https://github.com/0dh4m/watch-together)** | Node.js, Socket.IO, WebRTC, SQLite | Synchronized video rooms with adaptive drift correction, mesh voice chat and live messaging. |
+| **[nexcord](https://github.com/0dh4m/nexcord)** | JavaScript, Vite, Socket.IO, WebRTC | Discord-inspired community workspace with channels, roles, voice and screen sharing. [Live demo](https://0dh4m.github.io/demos/nexcord/index.html) |
 | **[cyberops-academy](https://github.com/0dh4m/cyberops-academy)** | PHP 8, JavaScript, MySQL/PostgreSQL | Cybersecurity study platform: 19 modules, 6 in-browser labs, 8 CTFs, MITRE ATT&CK and SOC wargames. |
 | **[happy-gym-pro](https://github.com/0dh4m/happy-gym-pro)** | C# WPF, PHP 8, MySQL, Gemini | PFE nutrition & meal-planning ecosystem with macro calculator, AI meal generation and WhatsApp OTP. |
 | **[duallumi-pro](https://github.com/0dh4m/duallumi-pro)** | Python, Bleak BLE, Electron | Reverse-engineered ELK-BLEDOM / KeepSmile lighting controller with desktop tray and PyQt6 UI. |
 | **[dualaudio-sync](https://github.com/0dh4m/dualaudio-sync)** | Python, WASAPI, SoCo UPnP | Routes Windows audio to a Sonos speaker and a Bluetooth/AUX speaker with millisecond delay calibration. |
 | **[hotel-management-system](https://github.com/0dh4m/hotel-management-system)** | PHP 8 OOP, PDO, MySQL | Hotel & riad management for SARL HIND ET PIERRE: rooms, guests, bookings and MAD invoices. |
-| **[0dh4m.github.io](https://github.com/0dh4m/0dh4m.github.io)** | HTML5, CSS3, Vanilla JS | Portfolio with 6 project previews, EN/FR content and a Moroccan Futurism design. |
+| **[0dh4m.github.io](https://github.com/0dh4m/0dh4m.github.io)** | HTML5, CSS3, Vanilla JS | Portfolio with 7 project previews, EN/FR content and a Moroccan Futurism design. |
 
-👉 **Explore all 6 project previews:** [0dh4m.github.io](https://0dh4m.github.io/)
+👉 **Explore all 7 project previews:** [0dh4m.github.io/projects.html](https://0dh4m.github.io/projects.html)
 
 ---
 
